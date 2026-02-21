@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque ratione voluptatem quas quia necessitatibus illo at est dolor dolorem perspiciatis repellat dolorum eaque sint amet, corporis non dolores. Beatae, aut?
+    Voluptate, ea, rerum, dolorum aperiam hic in doloremque nesciunt ipsum eum ullam animi quod corrupti totam rem sint harum tenetur dignissimos voluptates facere quos delectus dolore veritatis quo. Corrupti, a?
+    Deserunt a quas velit minima quidem hic praesentium quae, dolores ex veritatis dolor delectus, vitae obcaecati laudantium architecto doloremque quisquam, eaque iusto laboriosam voluptatem totam minus fuga voluptatibus eius. Tempore.</p>
+
+    <script>
+        let response = async () => {
+            let data = await fetch('http://localhost:4000/api/profile');
+            if (data.status == 200) {
+                return data.json();
+            }else{
+                console.log('Juancokk');
+            }
+        }
+
+
+        let apa = response();
+        console.log(apa);
+        
+    </script>
+
+</body>
+</html>
